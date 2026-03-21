@@ -25,8 +25,8 @@
 | Project | What it is | Stack |
 |:---|:---|:---|
 | **[ScoreNow](https://app.scorenow.eu)** | All-in-one club management platform — replaces WhatsApp, Excel & chaos for handball clubs | Flutter · Dart · Supabase · GitHub Actions |
-| **RHBL.app** | The digital home of the **Rollstuhlhandball Bundesliga** — schedules, stats, live scores | Flutter · Dart · Supabase |
-| **GBO.app** | Platform for the **German Beach Open** — tournament management & results | Flutter · Dart · Supabase |
+| **RHBL.app** | The digital home of the **Rollstuhlhandball Bundesliga** — schedules, stats, live scores | Flutter · Dart · Firebase |
+| **GBO.app** | Platform for the **German Beach Open** — tournament management & results | Flutter · Dart · Firebase |
 
 ---
 
