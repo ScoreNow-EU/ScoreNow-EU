@@ -1,25 +1,74 @@
-<h1 align="center">Hi 👋, I'm Marie</h1>
-<h3 align="center">Jr. Software Developer @ E.ON & ScoreNow</h3>
+﻿<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=scorenow-eu&label=Profile%20views&color=0e75b6&style=flat" alt="scorenow-eu" /> </p>
+<img src="https://img.shields.io/badge/⚡-ScoreNow-0A1628?style=for-the-badge&labelColor=0A1628&color=FFA800" alt="ScoreNow" />
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=scorenow-eu" alt="scorenow-eu" /></a> </p>
+# Marie Danzer
 
-- 🔭 I’m currently working on **RHBL.app**
+**Jr. Software Developer · E.ON · ScoreNow**
 
-- 🌱 I’m currently learning **Dart, Flutter and well PowerBi**
+*Your club. One platform. Zero chaos.*
 
-- 📫 How to reach me **m.danzer@scorenow.eu**
+<br/>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+[![Website](https://img.shields.io/badge/scorenow.eu-FFA800?style=for-the-badge&logoColor=0A1628)](https://scorenow.eu)
+[![Mail](https://img.shields.io/badge/m.danzer@scorenow.eu-0A1628?style=for-the-badge&logo=gmail&logoColor=FFA800)](mailto:m.danzer@scorenow.eu)
+[![Profile Views](https://komarev.com/ghpvc/?username=scorenow-eu&style=for-the-badge&color=0A1628&label=PROFILE+VIEWS)](https://github.com/scorenow-eu)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.electronjs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/electron/electron-original.svg" alt="electron" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+</div>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=scorenow-eu&show_icons=true&locale=en&layout=compact" alt="scorenow-eu" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=scorenow-eu&show_icons=true&locale=en" alt="scorenow-eu" /></p>
+## ⚡ What I'm Building
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=scorenow-eu&" alt="scorenow-eu" /></p>
+> Shipping real products for real sports communities.
+
+| Project | What it is | Stack |
+|:---|:---|:---|
+| **[ScoreNow](https://app.scorenow.eu)** | All-in-one club management platform — replaces WhatsApp, Excel & chaos for handball clubs | Flutter · Dart · Supabase · GitHub Actions |
+| **RHBL.app** | The digital home of the **Rollstuhlhandball Bundesliga** — schedules, stats, live scores | Flutter · Dart · Supabase |
+| **GBO.app** | Platform for the **German Beach Open** — tournament management & results | Flutter · Dart · Supabase |
+
+---
+
+## 🛠️ Stack
+
+**Primary**
+
+![Dart](https://img.shields.io/badge/Dart-0A1628?style=for-the-badge&logo=dart&logoColor=00B4D8)
+![Flutter](https://img.shields.io/badge/Flutter-0A1628?style=for-the-badge&logo=flutter&logoColor=54C5F8)
+![Supabase](https://img.shields.io/badge/Supabase-0A1628?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0A1628?style=for-the-badge&logo=postgresql&logoColor=FFA800)
+
+**Web & Tooling**
+
+![HTML5](https://img.shields.io/badge/HTML5-0A1628?style=for-the-badge&logo=html5&logoColor=FFA800)
+![CSS3](https://img.shields.io/badge/CSS3-0A1628?style=for-the-badge&logo=css3&logoColor=FFA800)
+![JavaScript](https://img.shields.io/badge/JavaScript-0A1628?style=for-the-badge&logo=javascript&logoColor=FFA800)
+![Python](https://img.shields.io/badge/Python-0A1628?style=for-the-badge&logo=python&logoColor=FFA800)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0A1628?style=for-the-badge&logo=githubactions&logoColor=FFA800)
+![Figma](https://img.shields.io/badge/Figma-0A1628?style=for-the-badge&logo=figma&logoColor=EC4899)
+
+
+---
+
+## 📊 Stats
+
+<div align="center">
+
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=scorenow-eu&show_icons=true&theme=dark&bg_color=0A1628&title_color=FFA800&icon_color=EC4899&text_color=ffffff&border_color=1e2d45&hide_border=false" alt="Marie's GitHub Stats" />
+&nbsp;
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs?username=scorenow-eu&layout=compact&theme=dark&bg_color=0A1628&title_color=FFA800&text_color=ffffff&border_color=1e2d45" alt="Top Languages" />
+
+<br/><br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=scorenow-eu&theme=dark&background=0A1628&ring=FFA800&fire=EC4899&currStreakLabel=FFA800&border=1e2d45" alt="Streak Stats" />
+
+</div>
+
+---
+
+<div align="center">
+
+<sub>Built with ⚡ by ScoreNow · <a href="https://scorenow.eu">scorenow.eu</a></sub>
+
+</div>
